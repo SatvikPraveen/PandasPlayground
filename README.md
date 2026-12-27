@@ -248,3 +248,7 @@ GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
 ## Author
 
 [Satvik Praveen](https://github.com/SatvikPraveen) · satvikpraveen707@gmail.com
+
+---
+
+If this was useful, a star helps others find it.
